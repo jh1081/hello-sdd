@@ -30,3 +30,33 @@ Requisitos del Contrato:
    - NO omitas propiedades ni uses comodines flexibles como `any` u objetos genéricos no tipados.
    - NO inventes campos que no estén mencionados en la sección de contratos de datos de la SPEC.
 4. Salida: Devuelve exclusivamente el bloque de código del contrato, listo para ser guardado en un archivo sin explicaciones introductorias ni conclusiones.
+
+   -------------------------------------------------------------------------------------------------------------
+   Para las tareas:
+   Actúa como Tech Lead de CondoCore y genera el archivo de tareas (PLAN.md / tareas.md) a partir de la SPEC técnica adjunta.
+
+Debes alinearte estrictamente a la Constitución de CondoCore:
+1. Stack y Arquitectura:
+   - Solo FastAPI, React 18 (Vite) y MariaDB directo (sin ORMs pesados ni librerías adicionales innecesarias).
+   - Separación estricta: lógica financiera, cálculos y transacciones en services de backend; la UI solo captura y renderiza.
+   - Schemas Pydantic mandan como contrato único de datos.
+   - Mensajes de error y respuestas al usuario 100% en español.
+
+2. Reglas de Desglose de Tareas:
+   - Duración: Cada tarea debe tomar <= 30 minutos.
+   - Orden secuencial estricto por dependencias: Base de Datos -> Schemas Pydantic -> Services (Lógica) -> Endpoints -> Frontend -> Verificación Integral.
+   - Checkboxes de Markdown (- [ ]).
+
+3. Estructura Obligatoria por Tarea:
+   - **Título y Dependencia:** Ej. `T3 — Backend: Servicio Centralizado (...)` y `Depende de: T2`.
+   - **Requerimientos cubiertos:** Listar los RFs atendidos.
+   - **Archivos Involucrados (File Scope):** Rutas exactas a crear o modificar. Prohibido tocar módulos fuera de ese alcance.
+   - **Hacer:** Pasos concretos.
+     * En endpoints/services: garantizar filtrado estricto por `company_id` y `SELECT ... FOR UPDATE` si maneja concurrencia financiera o correlativos.
+   - **Hecho cuando (Verificación estricta según Art. 4):**
+     * Cero tests decorativos.
+     * En Backend/BD: Verificación mediante comprobación concreta en base de datos (queries MariaDB) o llamadas HTTP reproducibles (usando la empresa de prueba: "Residencias Las Palmas").
+     * En Frontend: El criterio debe incluir que `npm --prefix frontend run build` finalice con código de salida 0.
+
+Salida esperada:
+Genera únicamente el documento Markdown de tareas sin introducciones ni comentarios adicionales.
