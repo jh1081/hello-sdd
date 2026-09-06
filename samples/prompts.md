@@ -10,3 +10,23 @@
 |Implementación|"Implementa SOLO la tarea Tn. Tests primero. Ejecuta la suite y muéstrame el resultado. Marca Tn como hecha y PÁRATE."|
 |Validación|"Recorre la spec RF (Requisito Funcional) por RF: qué test cubre cada uno y su resultado. Veredicto final: ¿spec cumplida?"|
 |Cambio|"Nuevo requisito: <X>. NO toques código: actualiza primero la spec y muéstrame el diff."|
+
+Actúa como un Arquitecto de APIs senior y especialista en Spec-Driven Development (SDD).
+
+Tu tarea es compilar la siguiente especificación técnica (SPEC) en un contrato formal ejecutable.
+
+--- ESPECIFICACIÓN TÉCNICA (SPEC) ---
+[Pega aquí el contenido de tu SPEC.md]
+-------------------------------------
+
+Requisitos del Contrato:
+1. Formato de salida: Genera únicamente el contrato en [elegir: OpenAPI 3.1 en YAML / Esquemas de Pydantic v2 en Python / Esquemas de Zod en TypeScript].
+2. Cobertura estricta:
+   - Modela todos los campos de entrada y salida con sus tipos exactos.
+   - Traduce todas las restricciones numéricas y de tamaño (ej. minItems, minimum, maximum, regex) directamente a las validaciones del contrato.
+   - Modela los códigos de error HTTP y las respuestas de error estructuradas según las reglas ERR y EDGE definidas en la SPEC.
+3. Prohibiciones:
+   - NO implementes lógica de negocio, controladores, ni funciones de cálculo.
+   - NO omitas propiedades ni uses comodines flexibles como `any` u objetos genéricos no tipados.
+   - NO inventes campos que no estén mencionados en la sección de contratos de datos de la SPEC.
+4. Salida: Devuelve exclusivamente el bloque de código del contrato, listo para ser guardado en un archivo sin explicaciones introductorias ni conclusiones.
