@@ -60,3 +60,6 @@ Debes alinearte estrictamente a la Constitución de CondoCore:
 
 Salida esperada:
 Genera únicamente el documento Markdown de tareas sin introducciones ni comentarios adicionales.
+-----------------------------------------------------------------------------------------------------------------------------------------
+### Tareas Delta ###
+Paso C: Crear "Tareas Delta" en tareas.mdNo modifiques tareas pasadas que ya están marcadas como [x] (T1 a T13). Agrega tareas incrementales al final del archivo:  
