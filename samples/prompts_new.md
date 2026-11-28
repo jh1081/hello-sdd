@@ -20,7 +20,7 @@ Aquí tienes la adaptación de cada instrucción. El objetivo principal es indic
 
 ### 3. Plan (Actualización de arquitectura e impacto técnico)
 > **Prompt adaptado:**  
-> *"Lee la constitución/reglas base y el `spec.md` actualizado. Sin escribir código de implementación: **actualiza `plan-consolidado.md`**. Identifica qué partes de la arquitectura, módulos existentes o modelos de datos se modifican y cuáles se añaden. Documenta las nuevas decisiones técnicas justificadas (incluyendo la alternativa descartada), la estrategia de pruebas para la nueva funcionalidad y los tests de regresión necesarios para lo ya construido. Mapea explícitamente qué RF cubre cada cambio."*
+> *"Lee la constitución/reglas base y el `spec-consolidado.md` actualizado. Sin escribir código de implementación: **actualiza `plan-consolidado.md`**. Identifica qué partes de la arquitectura, módulos existentes o modelos de datos se modifican y cuáles se añaden. Documenta las nuevas decisiones técnicas justificadas (incluyendo la alternativa descartada), la estrategia de pruebas para la nueva funcionalidad y los tests de regresión necesarios para lo ya construido. Mapea explícitamente qué RF cubre cada cambio."*
 
 * **Por qué funciona:** Exige diferenciar entre "código nuevo" y "refactor/modificación de código existente", forzando a contemplar pruebas de regresión.
 
