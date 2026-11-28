@@ -4,7 +4,7 @@ Aquí tienes la adaptación de cada instrucción. El objetivo principal es indic
 
 ### 1. Spec (Entrevista y Actualización)
 > **Prompt adaptado:**  
-> *"NO escribas código. Lee el `spec.md` actual y el nuevo requerimiento/cambio que te proporciono. Hazme preguntas de una en una (máx. 6) enfocadas en: impacto sobre el comportamiento existente, casos límite de la nueva funcionalidad, posibles regresiones y alcance. Tras mis respuestas, **actualiza `spec-consolidado.md`** integrando los cambios: mantén o ajusta los Requerimientos Funcionales (RF) existentes numerados en sintaxis EARS, agrega los nuevos RF, actualiza el 'fuera de alcance', el manejo de errores y los criterios de aceptación. Solo el QUÉ y el POR QUÉ, manteniendo una única fuente de la verdad."*
+> *"NO escribas código. Lee el **`spec-consolidado.md`** actual y el nuevo requerimiento/cambio que te proporciono. Hazme preguntas de una en una (máx. 6) enfocadas en: impacto sobre el comportamiento existente, casos límite de la nueva funcionalidad, posibles regresiones y alcance. Tras mis respuestas, **actualiza `spec-consolidado.md`** integrando los cambios: mantén o ajusta los Requerimientos Funcionales (RF) existentes numerados en sintaxis EARS, agrega los nuevos RF, actualiza el 'fuera de alcance', el manejo de errores y los criterios de aceptación. Solo el QUÉ y el POR QUÉ, manteniendo una única fuente de la verdad."*
 
 * **Por qué funciona:** Obliga al modelo a evaluar el impacto cruzado con lo que ya estaba especificado y le prohíbe reescribir todo ignorando el contexto anterior.
 
