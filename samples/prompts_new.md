@@ -28,6 +28,6 @@ Aquí tienes la adaptación de cada instrucción. El objetivo principal es indic
 
 ### 4. Tareas (Descomposición de cambios y nuevas tareas)
 > **Prompt adaptado:**  
-> *"Lee el `plan.md` actualizado y el estado actual de `tareas--consolidado.md`. Sin tocar las tareas ya completadas, **actualiza la lista de tareas**: inserta las nuevas tareas y ajusta o reordena las pendientes según sus dependencias técnicas. Cada tarea debe durar <30 min, estar vinculada a sus respectivos RF e incluir una condición 'Hecho cuando:' verificable (incluyendo validación de no regresión). Usa formato con checkboxes `[ ]`."*
+> *"Lee el `plan-consolidado.md` actualizado y el estado actual de `tareas-consolidado.md`. Sin tocar las tareas ya completadas, **actualiza la lista de tareas**: inserta las nuevas tareas y ajusta o reordena las pendientes según sus dependencias técnicas. Cada tarea debe durar <30 min, estar vinculada a sus respectivos RF e incluir una condición 'Hecho cuando:' verificable (incluyendo validación de no regresión). Usa formato con checkboxes `[ ]`."*
 
 * **Por qué funciona:** Protege el historial de lo que ya se completó y evita que la IA regenere una lista que te haga rehacer trabajo ya validado.
