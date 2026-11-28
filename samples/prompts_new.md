@@ -12,7 +12,7 @@ Aquí tienes la adaptación de cada instrucción. El objetivo principal es indic
 
 ### 2. Clarificación (QA de la especificación actualizada)
 > **Prompt adaptado:**  
-> *"Revisa el `spec-consolidado.md` actualizado actuando como un QA profesional senior: busca ambigüedades, contradicciones entre los requerimientos antiguos y los nuevos, casos límite no contemplados, vacíos que puedan causar regresiones en lo ya implementado y posibles conflictos con la constitución/reglas base del proyecto. Solo detecta e informa de los hallazgos con su impacto; no resuelvas ni edites aún."*
+> *"Revisa el `spec-consolidado.md` actualizado actuando como un QA profesional senior: busca ambigüedades, contradicciones entre los requerimientos antiguos y los nuevos, casos límite no contemplados, vacíos que puedan causar regresiones en lo ya implementado y posibles conflictos con la constitución/reglas base del proyecto. detecta e informa de los hallazgos con su impacto; resuelve y si es necesario realizame preguntas."*
 
 * **Por qué funciona:** Pone foco crítico en la **consistencia** (que lo nuevo no rompa o contradiga lo viejo).
 
